@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2eb">
+<title>Portfolio Standards · ChapNetAI Technologies</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#20201e;--muted:#45433f;--orange:#a94316;--purple:#554477;--line:#d5cec2;--white:#fffdf8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 Arial,sans-serif}
+a{color:#78300f;text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+header{padding:18px clamp(20px,7vw,90px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:17px;font-weight:900;letter-spacing:2px;color:var(--ink);text-decoration:none}
+.top-link{font-weight:bold}
+main{width:min(900px,88%);margin:48px auto 72px}
+.eyebrow{color:var(--orange);font-size:14px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.1;letter-spacing:-1.5px;margin:10px 0 28px}
+h2{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:38px 0 12px;color:var(--purple)}
+h3{font-size:22px;margin:28px 0 8px}
+p,li{color:var(--muted)}
+li{margin:7px 0;padding-left:4px}
+strong{color:var(--ink)}
+article{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:clamp(22px,5vw,48px);overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;min-width:560px;background:var(--white)}
+th,td{padding:13px;text-align:left;vertical-align:top;border:1px solid var(--line)}
+th{background:#eee8dc;color:var(--ink)}
+code{background:#eee8dc;padding:2px 5px;border-radius:4px}
+footer{border-top:1px solid var(--line);padding:24px 7%;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.button{display:inline-block;background:var(--ink);color:white;padding:12px 18px;border-radius:5px;text-decoration:none;font-weight:bold;margin:22px 12px 0 0}
+.button:hover{background:var(--orange)}
+@media(max-width:600px){header{align-items:flex-start}main{width:92%;margin:28px auto 48px}article{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../index.html">CHAPNETAI</a>
+<a class="top-link" href="../index.html">Back to portfolio</a>
+</header>
+<main>
+<div class="eyebrow">ChapNetAI Technologies · Documentation</div>
+<h1>Portfolio Standards</h1>
+<article>
+<h2>Accuracy and evidence</h2>
+<p>Every material claim should be classified as one of:</p>
+<ul>
+<li><strong>Verified:</strong> Supported by current repository evidence or a recorded test.</li>
+<li><strong>Founder-reported:</strong> Based on the founder's account, not independently verified.</li>
+<li><strong>Planned:</strong> An intended future capability.</li>
+<li><strong>Unverified:</strong> Requires further inspection before publication.</li>
+</ul>
+<p>Do not describe a planned feature as implemented. Do not report a test as passing unless it was actually run and its result inspected.</p>
+<h2>Privacy and security</h2>
+<p>Never publish credentials, tokens, private keys, personal data, private customer information, or sensitive operational records.</p>
+<p>Review configuration files, logs, databases, test fixtures, screenshots, and sample data before including them in public materials.</p>
+<h2>Licensing and rights</h2>
+<p>Before releasing source code or assets, review ownership, licenses, dependency obligations, data-source terms, and redistribution rights.</p>
+<p>A missing license is not permission to reuse or redistribute material. A project being described in this portfolio does not authorize its source code to become public.</p>
+<h2>Release control</h2>
+<p>Portfolio documentation and source-code publication are separate decisions. Each public release requires explicit founder authorization and an appropriate review.</p>
+<p>No commit, push, deployment, publication, permission change, purchase, or external submission is authorized merely by creating these documents.</p>
+<h2>Quality review</h2>
+<p>Before describing a project as ready for release, inspect its current working tree, run relevant tests and static checks, review the diff, and record limitations and unresolved risks.</p>
+</article>
+<a class="button" href="../index.html">Return to portfolio</a>
+<a class="button" href="documentation.html">All documentation</a>
+</main>
+<footer>
+<span>ChapNetAI Technologies</span>
+<span>Building the means to build the dream.</span>
+</footer>
+</body>
+</html>
