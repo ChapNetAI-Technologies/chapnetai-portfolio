@@ -12,23 +12,46 @@ shared platforms, and practical software systems.**
 
 
 
-This repository is the GitHub-native portfolio for ChapNetAI Technologies.
+This repository contains the public ChapNetAI Technologies portfolio website and its supporting documentation.
 
-It documents the company's direction, selected projects, engineering work,
+It documents the venture's direction, selected projects, engineering work, and development milestones.
 
-and development milestones.
-
-
-
-It is designed to be read directly on GitHub—not as a separately hosted
-
-website.
+The repository includes a standalone responsive HTML, CSS, and JavaScript website, alongside this GitHub-readable overview.
 
 
 
 ---
 
 
+
+## Development journey: May–December 2026
+
+The founder's GitHub inventory contains **107 accessible repositories** across
+the personal account and the ChapNetAI Technologies organization. All 107
+were created on or after May 1, 2026.
+
+| Month | Repositories created |
+|---|---:|
+| May 2026 | 24 |
+| June 2026 | 29 |
+| July 2026 | 18 |
+| August 2026 | 0 |
+| September 2026 | 5 |
+| October 2026 | 14 |
+| November 2026 | 14 |
+| December 2026 | 3 |
+| **Total** | **107** |
+
+At the time of the inventory, **104 repositories were private and 3 were
+public**. The portfolio spans application engineering, APIs, databases,
+automation, testing, research, and product development. The founder's
+development workflow uses an Android phone and Termux.
+
+**Evidence boundary:** These figures describe accessible GitHub repositories
+and their creation timestamps. They do not mean that 107 finished products
+were built or released. Repository visibility, primary-language labels, and
+creation dates do not establish product maturity, code volume, commercial
+performance, or continuous activity. Private project details remain protected.
 
 ## About ChapNetAI
 
