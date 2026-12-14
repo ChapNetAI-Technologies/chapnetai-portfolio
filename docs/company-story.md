@@ -1,52 +1,61 @@
-# Company and Founder Story
+# My Story
 
 ## ChapNetAI Technologies
 
 **Building the means to build the dream.**
 
-ChapNetAI is an independent technology venture focused on developing
-AI-enabled products, shared intelligence capabilities, and practical
-software systems.
+I'm Brandon Chappell. I'm 50 years old, and this is how I got started.
 
-## The beginning
+## March 1, 2025
 
-The founder identifies **March 1, 2025** as the date ChapNetAI was
-conceived and the decision was made to develop it as an AI company.
+That was the day I decided to do something different.
 
-This date is founder-reported history. It should not be presented as
-independently verified repository history unless supporting records
-are separately reviewed.
+I had spent enough time scrolling through social media. I decided to
+put that time into learning how to build the things I had in mind. I
+wanted to understand technology, artificial intelligence, and software
+development—not just talk about ideas, but learn how to make them real.
 
-The early work involved experimentation with AI tools and exploration
-of what an AI-centered technology company could become. Some early
-work may no longer be represented in the current GitHub repositories.
+From March 2025 until I created my GitHub account in May 2026, I spent
+my time researching, studying, experimenting, and learning. I had a
+lot to figure out, and I worked through it one step at a time.
 
-## Direction
+## May 2026 and what followed
 
-The company is intended to develop a connected portfolio of specialized
-products supported by shared intelligence and engineering capabilities.
+When I created my GitHub account in May 2026, I began putting that
+preparation into practice. I started creating repositories, organizing
+projects, building applications, and testing ideas.
 
-The strategy includes AI-assisted research, software development,
-automation, business operations, and systems serving practical needs.
+I do my development work using an Android phone and Termux. The work
+covers business applications, research projects, interactive software,
+and engineering foundations.
 
-ChapBot is intended to become the AI CEO concept for the enterprise.
-This describes a strategic objective, not a claim that an autonomous
-AI executive is currently deployed or authorized to make company
-decisions.
+The repository count is a record of projects and development activity.
+It does not mean every repository is a finished product or ready for
+customers. I want to be clear about what is built and what still needs
+work.
 
-## Founder authority and governance
+## What I'm building toward
 
-The founder retains ownership and final authority over the enterprise.
-Actions reserved for explicit human approval must not be treated as
-automatically delegated to AI systems.
+ChapNetAI is an independent technology venture and business brand.
+I'm working toward useful products and software that address real
+problems. Where it makes sense, I want those products to benefit from
+shared technology.
 
-Planning, experimentation, and local implementation do not by themselves
-authorize publication, deployment, spending, external submissions,
-or changes to access and permissions.
+ChapBot is a long-term AI CEO concept. It is a direction I'm working
+toward, not an autonomous executive currently running the business.
+I retain responsibility and final authority over decisions that require
+my approval.
 
-## What this story does—and does not—claim
+## What matters to me
 
-This document records the founder's account and the intended direction
-of the company. It does not independently establish incorporation
-details, commercial performance, customer adoption, revenue, or the
-completion of planned systems. Those claims require separate evidence.
+I want to build things that work, test them, be honest about their
+limitations, and keep improving them. I don't want to call something
+finished when it isn't. I also take privacy, software rights, data
+rights, and release decisions seriously.
+
+ChapNetAI grew out of that decision. It was a personal turning point,
+not the legal formation date of a company.
+
+This is my account of the journey and the work. Product status,
+commercial results, customer adoption, and release readiness must be
+judged by their own evidence.

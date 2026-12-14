@@ -7,6 +7,7 @@ a substitute for reviewing each project's current source repository.
 | Business operations | WorkForce-365 | Workforce management, workforce intelligence, and AI-powered operations. | Paused. |
 | Business operations | TransitDesk 365 | Proposed multi-organization transportation coordination for passenger requests, drivers, and routes. | Paused concept; implementation requires verification. |
 | Social and interactive products | BrēBlik | Social-publishing application with account, profile, media, feed, and interaction foundations. | Development foundation; advanced roadmap features are not represented as complete. |
+| Social and interactive products | Oriavo | Dating application. | In development. |
 | Social and interactive products | 365 Sports Hub | Multi-sport information, schedules, news, fan engagement, and sports data quality. | Evolving product; coverage and provider availability vary. |
 | Social and interactive products | Stride 365 | Local-first step-tracking application. | Core experience previously developed; current state requires verification. |
 | Social and interactive products | Gaming Academy | Interactive learning and practice applications for casino games and related subjects. | Development; current scope requires verification. |

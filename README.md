@@ -57,15 +57,16 @@ performance, or continuous activity. Private project details remain protected.
 
 
 
-ChapNetAI is an independent technology venture founded around the idea
+ChapNetAI is the independent technology venture I started building
+toward after deciding to learn how to turn my ideas into working
+technology.
 
-that AI can help people build, operate, and improve useful technology.
-
-
-
-The founder identifies **March 1, 2025** as the date ChapNetAI was
-
-conceived and formally established as an AI-company direction.
+I'm 50 years old. My learning journey began on **March 1, 2025**.
+I spent the time before joining GitHub researching, studying, learning,
+and figuring out how to build what I had in mind. I created my GitHub
+account in May 2026 and began putting that preparation into practice.
+March 1, 2025 marks the start of that journey, not the legal formation
+of a company.
 
 
 
@@ -97,6 +98,7 @@ is complete or that every repository is approved for public source release.
 | Business operations | **WorkForce-365** | Workforce management, workforce intelligence, and AI-powered operations. | Paused. |
 | Business operations | **TransitDesk 365** | Proposed multi-organization transportation coordination for passenger requests, drivers, and routes. | Paused concept; implementation requires verification. |
 | Social and interactive products | **BrēBlik** | Social-publishing application with account, profile, media, feed, and interaction foundations. | Development foundation; advanced roadmap features are not represented as complete. |
+| Social and interactive products | **Oriavo** | Dating application. | In development. |
 | Social and interactive products | **365 Sports Hub** | Multi-sport information, schedules, news, fan engagement, and sports data quality. | Evolving product; coverage and provider availability vary. |
 | Social and interactive products | **Stride 365** | Local-first step-tracking application. | Core experience previously developed; current state requires verification. |
 | Social and interactive products | **Gaming Academy** | Interactive learning and practice applications for casino games and related subjects. | Development; current scope requires verification. |
